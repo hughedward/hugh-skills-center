@@ -1,0 +1,4 @@
+interface:
+  display_name: "AgentCore Agent Builder"
+  short_description: "通过对话创建本地 AgentCore 可部署智能体工程"
+  default_prompt: "Use $agentcore-agent-builder to turn my agent idea into a reviewed local project with an optional AgentCore deployment."
